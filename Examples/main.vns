@@ -1,0 +1,10 @@
+speak "Narrator" "Its raining.."
+
+quesion "Are you scared?"{
+    "Yes"{
+        speak "Narrator" "Your lying. I know your scared.."
+    }
+    "No"{
+        speak "Narrator" "Brave Guy!"
+    }
+}
